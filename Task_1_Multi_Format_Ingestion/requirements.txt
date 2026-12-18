@@ -1,0 +1,7 @@
+pymupdf
+python-docx
+openpyxl
+Pillow
+pytesseract
+fastapi
+uvicorn
